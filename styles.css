@@ -582,6 +582,22 @@ html {
         height: 220px;
     }
 }
+.music-section {
+    text-align: center;
+    padding: 40px;
+    background-color: #f5eadc;
+    border-radius: 15px;
+    margin: 30px;
+}
 
+.music-section h2 {
+    color: #70452b;
+}
+
+.music-section audio {
+    width: 300px;
+    max-width: 100%;
+    margin-top: 15px;
+}
 
 
