@@ -1,0 +1,315 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <head>
+        <meta charset ="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AVITARA</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+    <body> 
+        <header> 
+    <nav class="navbar">
+
+        <a href="#home" class="logo">AVITARA</a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products">Our Crafts</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#find-us">Find Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <span id="cart-count">Cart (0)</span>
+            <button id="theme-toggle">🌙</button>
+        </div>
+
+    </nav>
+</header> 
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="hero-tag">HANDMADE WITH LOVE</p>
+
+        <h1>Every Craft Tells a Story</h1>
+
+        <p>
+            Discover the beauty of handmade creations.
+            From pottery and crochet to embroidery and
+            jute crafts, every piece is made with love.
+        </p>
+        <p id="greeting" class="hero-tag">
+    HANDMADE WITH LOVE
+</p>
+
+        <div class="hero-buttons">
+            <a href="#products" class="primary-btn">
+                Explore Crafts
+            </a>
+
+            <a href="#about" class="secondary-btn">
+                Our Story
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="images/logos.jpeg"
+             alt="Beautiful handmade crafts">
+    </div>
+
+</section> 
+
+<!-- About Us Section -->
+
+<section id="about" class="about">
+
+    <div class="about-image">
+        <img src="images/handmade.png"
+             alt="Traditional handmade crafts">
+    </div>
+
+    <div class="about-content">
+
+        <p class="about-tag">OUR STORY</p>
+
+        <h2>About AVITARA</h2>
+
+        <h3>Preserving Tradition, Creating Beautiful Memories.</h3>
+
+        <p>
+            AVITARA is a place where creativity meets tradition.
+            We bring together beautiful handmade creations such as
+            pottery, crochet, embroidery, jute crafts and more.
+        </p>
+
+        <p>
+            Every product reflects the dedication, creativity
+            and love of skilled artisans. We believe that every
+            handmade creation has a unique story to tell.
+        </p>
+
+        <a href="#products" class="about-btn">
+            Explore Our Crafts
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- OUR HANDMADE CRAFTS -->
+
+<section class="products" id="products">
+
+    <h2>Our Handmade Crafts</h2>
+    <p>Explore our beautiful handmade collections</p>
+    <div class="product-wrapper">
+
+        <!-- Left Arrow -->
+        <button class="arrow" onclick="moveLeft()">
+            &#10094;
+        </button>
+
+        <!-- Product Cards -->
+        <div class="product-container" id="product-container">
+
+            <!-- Keep your existing 6 product cards here -->
+
+        </div>
+
+        <!-- Right Arrow -->
+        <button class="arrow" onclick="moveRight()">
+            &#10095;
+        </button>
+
+    </div>
+
+    <div class="product-container">
+
+        <!-- Card 1 -->
+        <div class="product-card">
+            <img src="images/POTTERY.PNG" alt="Pottery">
+            <h3>Pottery</h3>
+            <h4>Starting from ₹450</h4>
+            <a href="#pottery" class="explore-btn">Explore More</a>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="product-card">
+            <img src="images/CROCHET.PNG" alt="Crochet">
+            <h3>Crochet Crafts</h3>
+            <h4>Starting from ₹350</h4>
+            <a href="#crochet" class="explore-btn">Explore More</a>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="product-card">
+            <img src="images/EMBROIDERY.PNG" alt="Embroidery">
+            <h3>Embroidery</h3>
+            <h4>Starting from ₹550</h4>
+            <a href="#embroidery" class="explore-btn">Explore More</a>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="product-card">
+            <img src="images/JUTEBAG.PNG" alt="Jute Bags">
+            <h3>Jute Bags</h3>
+            <h4>Starting from ₹650</h4>
+            <a href="#jute" class="explore-btn">Explore More</a>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="product-card">
+            <img src="images/MACRAME.png" alt="Macrame">
+            <h3>Macrame</h3>
+            <h4>Starting from ₹500</h4>
+            <a href="#macrame" class="explore-btn">Explore More</a>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="product-card">
+            <img src="images/personalised gifts.png" alt="paper crafts">
+            <h3>paper crafts</h3>
+            <h4>Starting from ₹200</h4>
+            <a href="#traditional" class="explore-btn">Explore More</a>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+    </div>
+
+</section> 
+
+<!-- Pricing Section -->
+
+<section class="pricing" id="pricing">
+
+    <h2>Our Pricing</h2>
+
+    <p>Beautiful handmade creations at affordable prices.</p>
+
+    <table>
+        <tr>
+            <th>Craft Category</th>
+            <th>Products</th>
+            <th>Starting Price</th>
+        </tr>
+
+        <tr>
+            <td>Pottery</td>
+            <td>Mugs, Pots, Vases</td>
+            <td>₹450</td>
+        </tr>
+
+        <tr>
+            <td>Crochet</td>
+            <td>Flowers, Toys, Bags</td>
+            <td>₹350</td>
+        </tr>
+
+        <tr>
+            <td>Embroidery</td>
+            <td>Cushions, Hoops</td>
+            <td>₹550</td>
+        </tr>
+
+        <tr>
+            <td>Jute Crafts</td>
+            <td>Handbags, Baskets</td>
+            <td>₹650</td>
+        </tr>
+
+        <tr>
+            <td>Macrame</td>
+            <td>Wall Hangings, Decor</td>
+            <td>₹500</td>
+        </tr>
+
+        <tr>
+            <td>paper crafts</td>
+            <td>Decorative Items, Gifts</td>
+            <td>₹200</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section class="find-us" id="find-us">
+
+    <h2>Find Us</h2>
+    <p>Visit us and explore the beauty of handmade crafts.</p>
+
+    <div class="map">
+        <iframe
+            src="https://www.google.com/maps?q=India&output=embed"
+            width="100%"
+            height="300"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+    <p>Have questions or want to customize your craft? Contact us!</p>
+
+    <form id="contact-form">
+
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <input type="email" id="email" placeholder="Your Email" required>
+
+        <input type="text" id="subject" placeholder="Subject" required>
+
+        <textarea id="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
+<footer class="footer">
+
+    <h2>AVICRAFTS</h2>
+
+    <p>Every Craft Tells a Story.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#products">Our Crafts</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p class="copyright">
+        © <span id="year"></span> AVICRAFTS. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+
+
+
+
+
+</html>
